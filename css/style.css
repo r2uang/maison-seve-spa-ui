@@ -104,7 +104,7 @@
 .breadcrumb{font-size:10px;letter-spacing:.15em;color:#c5a879;margin-bottom:18px;text-transform:uppercase}
 .breadcrumb a{color:#c5a879;opacity:.7}.breadcrumb span{margin:0 8px;opacity:.5}
 /* ── DICH VU PAGE ── */
-.dv-nav{background:#fff;border-bottom:1px solid #ede7e1;position:sticky;top:88px;z-index:40}
+.dv-nav{background:#fff;border-bottom:1px solid #ede7e1}
 .dv-nav-inner{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
 .dv-nav-inner::-webkit-scrollbar{display:none}
 .dv-nav-btn{border:0;background:none;padding:18px 22px;font-size:11px;letter-spacing:.1em;color:#77716c;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;transition:.2s}
@@ -208,6 +208,6 @@
   .cv-grid{grid-template-columns:repeat(2,1fr)}
   .contact-info-col{padding:45px 25px}
   .contact-form-right{padding:30px 22px}
-  .dv-nav{top:72px}
+
 }
 @media(max-width:390px){.hero h1{font-size:40px}.service-card{height:285px}.service-large{height:320px}.treatment-tabs{grid-template-columns:1fr}.contact-details{grid-template-columns:1fr}.contact-details .text-link{grid-column:auto}.dv-cards{grid-template-columns:1fr}.cv-grid{grid-template-columns:1fr}}
