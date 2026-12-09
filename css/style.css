@@ -48,13 +48,13 @@
 .tech-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .tech-card{background:#f6f2ed}.tech-card img{height:235px}.tech-card div{padding:22px 24px 27px}.tech-card small{font-size:9px;letter-spacing:.15em;color:#9a7e9f}.tech-card h3{font:23px "Playfair Display";margin:8px 0}.tech-card p{font-size:11px;color:#777;margin:0}
 /* ── DOCTOR ── */
-.doctor{background:#88749a;padding:0}
+.doctor{background:#292326;padding:0}
 .doctor-wrap{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
 .doctor-photo{height:560px;overflow:hidden}.doctor-photo img{height:100%;object-position:top center}
-.doctor-content{padding:80px 8% 70px;color:#fff;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;background:linear-gradient(135deg,#88749a,#685578)}
-.doctor-content h2{font-size:47px}.doctor-content h2 em{color:#e0c9a7}
-.doctor-lead{font-size:13px;color:#e9e1eb;max-width:400px;margin:22px 0}
-.doctor-quote{border-left:1px solid #d2b990;padding:5px 0 5px 20px;margin:15px 0 27px;display:flex;gap:12px;max-width:420px}.doctor-quote span{font:35px "Playfair Display";color:#d2b990}.doctor-quote p{font:italic 16px/1.6 "Playfair Display";margin:0;color:#f5edf5}
+.doctor-content{padding:80px 8% 70px;color:#fff;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;background:linear-gradient(135deg,#2e2830,#1e1b1f)}
+.doctor-content h2{font-size:47px}.doctor-content h2 em{color:#c5a879}
+.doctor-lead{font-size:13px;color:#d8cfc8;max-width:400px;margin:22px 0}
+.doctor-quote{border-left:1px solid #c5a879;padding:5px 0 5px 20px;margin:15px 0 27px;display:flex;gap:12px;max-width:420px}.doctor-quote span{font:35px "Playfair Display";color:#c5a879}.doctor-quote p{font:italic 16px/1.6 "Playfair Display";margin:0;color:#f0eae4}
 /* ── REVIEWS ── */
 .reviews{background:var(--cream)}
 .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
